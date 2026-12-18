@@ -1,0 +1,5 @@
+# contains API keys
+config.env
+*.env
+*.log
+__pycache__/
