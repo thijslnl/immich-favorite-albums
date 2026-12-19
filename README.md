@@ -5,7 +5,6 @@ Puts the favorites of several [Immich](https://immich.app) accounts together in 
 
 Useful when two people each have their own account but want one collection of the best photos. Give a photo a heart, and the
 next run puts it in the right album. One Python script, no packages needed. Used with Immich 3.4.
-<!-- TODO Thijs: one sentence on how you use it at home, if you want that public. -->
 
 ## How it works
 
